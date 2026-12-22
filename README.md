@@ -1,69 +1,85 @@
+<div align="center">
+  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="90" alt="Waving"/>
 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-  <div id="badges">
-    <a href="https://www.linkedin.com/in/oluwatobi-david-65534b1a5/">
-      <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
-    <a href="https://www.instagram.com/that.tobitech/">
-      <img src="https://img.shields.io/badge/Instagram-red?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
-    </a>
-<!--     <a href="https://twitter.com/OluwatobiDave">
-      <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-    </a> -->
-  </div>
-  
-  <div>
-    <h2>Hi! I'm Tobi.
-      <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-    </h2>
-    <h4> 💻Software Engineer | :man_technologist: Frontend Developer | Aspiring Full Stack Developer<h4>
-    
-  </div>
+  <h1>Hi, I'm Tobi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" alt="wave"/></h1>
+
+  <p><b>Software Engineer</b> · Web & Mobile · TypeScript all the way</p>
+
+  <p>
+    <a href="https://portfolio-v2-swart-beta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+    <a href="https://www.linkedin.com/in/oluwatobi-david-65534b1a5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="https://www.instagram.com/that.tobitech/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  </p>
 </div>
 
-<div id="about">
-  <h2>:man_technologist:About Me</h2>
-  
-  <p> I'm a Frontend Developer, a passionate, self-motivated learner. I love learning, discovering new things and I love anything technology.</p>
-  
-  <p>:books: I Love reading</p>
-  
-  <p>:zap: In my free time, I take pictures of nature and read books.</p>
-  
-  <p>:seedling: I’m currently learning about Backend</p>
-  
-  <p>✍ Exploring Technical Content Writing </p>
-  
-  <p>👯 I’m looking to collaborate on anything related with Frontend Development.</p>
-  
+---
+
+## 👨🏾‍💻 About Me
+
+I'm a software engineer based in **Nigeria 🇳🇬**. I build fast, accessible web apps and cross-platform mobile apps, mostly with **React, React Native (Expo) and TypeScript**, and I work on the backend with **Node.js** when a project needs it.
+
+- 🚀 I build admin dashboards, client-facing web apps and mobile apps for real products
+- 📱 Lately I've been doing a lot of **React Native + Expo** work: file-based routing, native modules, animations and widgets
+- 🧠 I'm interested in AI-powered interfaces, 3D on the web (Three.js / R3F) and good developer experience
+- 🌱 Getting deeper into backend architecture, testing and system design
+- 📚 Away from the keyboard I read books and photograph nature
+- 🤝 Open to collaborating on frontend, mobile or full-stack projects
+
+---
+
+## 🛠 Tech Stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css" alt="Languages"/>
+</p>
+
+**Frontend & Mobile**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,threejs,materialui,bootstrap" alt="Frontend"/>
+</p>
+
+React Native · Expo · Expo Router · NativeWind · Reanimated · TanStack Query · Zustand · Redux Toolkit · shadcn/ui · Radix UI · React Hook Form · Zod · Recharts
+
+**Backend & Data**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend"/>
+</p>
+
+Mongoose · Sequelize · REST APIs · Stripe · Contentful (Headless CMS)
+
+**Testing, Tooling & DevOps**
+<p>
+  <img src="https://skillicons.dev/icons?i=jest,docker,git,github,vercel,vscode,figma,postman" alt="Tooling"/>
+</p>
+
+Playwright · React Testing Library · MSW · ESLint / Oxlint · Prettier
+
+---
+
+## 🌟 Featured Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**DonorLink**](https://github.com/EbvidPro/DonorLink) | Cross-platform mobile app | React Native · Expo Router · TypeScript |
+| [**Portfolio v2**](https://github.com/EbvidPro/portfolio_v2) ([live](https://portfolio-v2-swart-beta.vercel.app)) | My personal portfolio | React · Vite · Tailwind CSS · Motion · TypeScript |
+| [**World Rank**](https://github.com/EbvidPro/World-Rank) ([live](https://world-rank-peach.vercel.app)) | Country data explorer | Next.js · Material UI · JavaScript |
+| [**Marmite Blog**](https://github.com/EbvidPro/Contentful_practice_Project) ([live](https://marmite-blog.vercel.app)) | Blog powered by a headless CMS | Next.js · Contentful |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=EbvidPro&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EbvidPro&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=EbvidPro&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </div>
 
-<div id="tools">
-  <h2>🛠Languages and Tools:</h2>
-  
-  <div>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-  </div>
-</div>
+---
 
-<div>
-  <h2>:fire: My Stats :</h2> 
-  <div align='center'>
-    <a href="https://github.com/mmpacker/github-readme-stats">
-      <img height=200 src="https://github-readme-stats.vercel.app/api?username=EbvidPro&theme=dark&show_icons=true" />
-    </a>&nbsp&nbsp
-<!--     <a href="https://git.io/streak-stats">
-      <img height=200 src="http://github-readme-streak-stats.herokuapp.com?user=EbvidPro&theme=dark" />
-    </a>&nbsp&nbsp -->
-    <a href="https://github.com/mmpacker/github-readme-stats">
-      <img height=200 src="https://github-readme-stats.vercel.app/api/top-langs/?username=EbvidPro&theme=dark" />
-    </a>
-  </div>
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=EbvidPro&color=7aa2f7&style=flat-square&label=Profile+views" alt="Profile views"/>
+  <p><i>Thanks for stopping by. Let's build something great together! ✨</i></p>
 </div>
-
