@@ -14,7 +14,8 @@
   <a href="https://www.linkedin.com/in/david-tobi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:davidebenezer93@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://drive.google.com/file/d/111_YJBffeh1zKNCaW3k4OOMnX_BffMoy/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-34A853?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
-  <img src="https://img.shields.io/badge/Open%20to%20work-22c55e?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to work"/>
+  <a href="https://www.instagram.com/that.tobitech/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:davidebenezer93@gmail.com?subject=Opportunity%20for%20Tobi"><img src="https://img.shields.io/badge/Open%20to%20work-22c55e?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to work"/></a>
 </p>
 
 <br/>
