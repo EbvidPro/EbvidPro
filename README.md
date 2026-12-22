@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Oluwatobi%20David&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=React%20%26%20Next.js%20Developer%20for%20Startups&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Oluwatobi David — React & Next.js Developer for Startups"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Oluwatobi%20David&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=React%20and%20Next.js%20Developer%20for%20Startups&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Oluwatobi David — React & Next.js Developer for Startups"/>
 </p>
 
 <p align="center">
