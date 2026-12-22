@@ -105,15 +105,6 @@ const tobi = {
 
 <p align="center"><a href="https://thattobitech.vercel.app/#projects"><b>See the full case studies on my portfolio →</b></a></p>
 
-### 🧪 Open Source & Side Projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**DonorLink**](https://github.com/EbvidPro/DonorLink) | Cross-platform mobile app | React Native · Expo Router · TypeScript |
-| [**Portfolio**](https://github.com/EbvidPro/portfolio_v2) | My personal portfolio ([live](https://thattobitech.vercel.app/)) | React · Vite · Tailwind · Motion |
-| [**World Rank**](https://github.com/EbvidPro/World-Rank) | Explore and rank countries by data ([live](https://world-rank-peach.vercel.app)) | Next.js · Material UI |
-| [**Marmite Blog**](https://github.com/EbvidPro/Contentful_practice_Project) | Blog powered by a headless CMS ([live](https://marmite-blog.vercel.app)) | Next.js · Contentful |
-
 ## 🛠 Tech Stack
 
 <p align="center">
